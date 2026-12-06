@@ -1,0 +1,9 @@
+DOM ANTHONY | LANDING PAGE
+
+1. Extraia o ZIP completo. Abra index.html para visualizar no navegador ou use Live Server no VS Code.
+2. Para publicar no GitHub Pages, envie index.html, style.css, script.js e a pasta assets para a raiz do repositório. Em Settings > Pages, selecione Deploy from a branch, main, / (root). Após publicar, configure o domínio e HTTPS se desejar.
+3. O site não precisa de backend, API paga ou instalação de dependências. O Google Maps, o cardápio e as avaliações precisam de internet. Os vídeos são locais e carregados sob demanda.
+4. Links principais: cardápio https://app.cardapioweb.com/domanthony (sem parâmetros de rastreamento); avaliação https://search.google.com/local/writereview?placeid=ChIJOzYKYHDe3JQREzUzoous5EI ; WhatsApp 5541995125764; Instagram @domanthony_pizzaria, conforme imagem enviada.
+5. Dados a validar antes da publicação: o perfil comercial consultado em 06/12/2026 mostra 4,6/5 e 208 avaliações, e atendimento diário 18h30–23h30. A arte fornecida é ambígua para sexta a domingo e sugere meia-noite; por isso o site usa os horários do perfil com ressalva. Confirmar com o proprietário também o horário/dias de feijoada. Endereço: Rua Domingos Scucato, 777, Almirante Tamandaré/PR. A arte informa São Francisco, o perfil comercial informa Jardim Monte Santo; por isso não foi exibido bairro. A nota e a contagem são estáticas, com data explícita. O botão de avaliação é direto, sem filtrar clientes nem inventar depoimentos. Não foi possível testar o envio de uma avaliação real (exige conta Google).
+6. Após definir o domínio final, substitua og:image por URL absoluta pública e acrescente og:url e canonical no index.html. Não foram incluídos trackers, cookies próprios ou formulário de captura. O mapa é conteúdo externo do Google.
+7. Referências de estrutura consultadas: pizzariaestreladailha.com.br, piatza.com.br e jackpizza.com.br. Layout, textos e identidade são próprios desta landing page.
